@@ -27,13 +27,13 @@
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Personal Essay: Networks in Daily Life & Dream Network | `PDF` | 🟢 Completed | [เปิดดูไฟล์ PDF](https://github.com/Phumiphat-h/CP352005_683380092-4_Section1/blob/main/ASSIGNMENTS/ASS01/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B9%8C%20%E0%B9%80%E0%B8%AB%E0%B8%A1%20%E0%B8%A3%E0%B8%AB%E0%B8%B1%E0%B8%AA%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%20683380092-4%20%20CP352005%20Computer%20Networks.pdf) |
-| **ASS02** | Assignment 2 | `-` | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS02** | Assignment 2 | `PDF` | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
 | **ASS03** | Assignment 3 | `-` | ⚪ Not Started | `-` |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1 | `-` | ⚪ Not Started | [เปิดโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1 | `PDF` | 🟢 Completed | [เปิดโฟลเดอร์](LABORATORY/) |
 | **LAB02** | Lab 2 | `-` | ⚪ Not Started | [เปิดโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
